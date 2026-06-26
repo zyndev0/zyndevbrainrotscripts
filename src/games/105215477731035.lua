@@ -9,7 +9,7 @@ return function(section, data)
     local setdata = data[tostring(game.PlaceId)] or {}
     setdata.farmrots = setdata.farmrots or false
     data[tostring(game.PlaceId)] = setdata
-    writefile("BrainrotPolice/Config.json", game:GetService("HttpService"):JSONEncode(data))
+    writefile("ZynDevBrainrotScripts/Config.json", game:GetService("HttpService"):JSONEncode(data))
 
     elements:Toggle("Farm Brainrots", section, setdata.farmrots, function(v)
         setconfig("farmrots", v)

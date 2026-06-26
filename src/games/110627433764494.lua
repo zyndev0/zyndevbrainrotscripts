@@ -15,7 +15,7 @@ return function(section, data)
     local setdata = data[tostring(game.PlaceId)] or {}
     setdata.farming = setdata.farming or false
     data[tostring(game.PlaceId)] = setdata
-    writefile("BrainrotPolice/Config.json", game:GetService("HttpService"):JSONEncode(data))
+    writefile("ZynDevBrainrotScripts/Config.json", game:GetService("HttpService"):JSONEncode(data))
 
     elements:Textbox("Brainrot to Fake", section, "Tim Cheese", function(v)
         env.Fakee = v
@@ -86,3 +86,4 @@ return function(section, data)
         end
     end)
 end
+

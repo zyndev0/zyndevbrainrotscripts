@@ -13,7 +13,7 @@ return function(section, data)
     setdata.farmzone = setdata.farmzone or "13"
     setdata.maxprice = setdata.maxprice or "0"
     data[tostring(game.PlaceId)] = setdata
-    writefile("BrainrotPolice/Config.json", game:GetService("HttpService"):JSONEncode(data))
+    writefile("ZynDevBrainrotScripts/Config.json", game:GetService("HttpService"):JSONEncode(data))
 
     local player = game:GetService("Players").LocalPlayer
     local zonesFold = workspace.Zones

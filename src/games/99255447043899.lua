@@ -14,7 +14,7 @@ return function(section, data)
     setdata.farming = setdata.farming or false
     setdata.autosell = setdata.autosell or false
     data[tostring(game.PlaceId)] = setdata
-    writefile("BrainrotPolice/Config.json", game:GetService("HttpService"):JSONEncode(data))
+    writefile("ZynDevBrainrotScripts/Config.json", game:GetService("HttpService"):JSONEncode(data))
 
     local maxedCon
     elements:Toggle("Autoequip + Sell when maxed", section, env.Autosell, function(v)
@@ -83,3 +83,4 @@ return function(section, data)
     end)
 
 end
+

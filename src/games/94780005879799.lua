@@ -11,7 +11,7 @@ return function(section, data)
     setdata.farmsleepy = setdata.farmrofarmsleepyts or false
     setdata.farmog = setdata.farmog or false
     data[tostring(game.PlaceId)] = setdata
-    writefile("BrainrotPolice/Config.json", game:GetService("HttpService"):JSONEncode(data))
+    writefile("ZynDevBrainrotScripts/Config.json", game:GetService("HttpService"):JSONEncode(data))
 
     elements:Toggle("Add Inf Spins", section, setdata.addspins, function(v)
         setconfig("addspins", v)

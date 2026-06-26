@@ -15,7 +15,7 @@ return function(section, data)
     setdata.automoney = setdata.automoney or false
     setdata.autorebirth = setdata.autorebirth or false
     data[tostring(game.PlaceId)] = setdata
-    writefile("BrainrotPolice/Config.json", game:GetService("HttpService"):JSONEncode(data))
+    writefile("ZynDevBrainrotScripts/Config.json", game:GetService("HttpService"):JSONEncode(data))
 
     elements:Toggle("Auto Money", section, setdata.automoney, function(v)
         getgenv().setconfig("automoney", v)
@@ -53,3 +53,4 @@ return function(section, data)
         end
     end)
 end
+

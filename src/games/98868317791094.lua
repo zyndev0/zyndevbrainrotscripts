@@ -14,7 +14,7 @@ return function(section, data)
     setdata.autocollect = setdata.autocollect or false
     setdata.stealfromall = setdata.stealfromall or false
     data[tostring(game.PlaceId)] = setdata
-    writefile("BrainrotPolice/Config.json", game:GetService("HttpService"):JSONEncode(data))
+    writefile("ZynDevBrainrotScripts/Config.json", game:GetService("HttpService"):JSONEncode(data))
 
     local plr = game:GetService("Players").LocalPlayer
 

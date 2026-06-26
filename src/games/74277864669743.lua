@@ -18,7 +18,7 @@ return function(section, data)
     setdata.farmspeed = setdata.farmspeed or false
     setdata.farmcollect = setdata.farmcollect or false
     data[tostring(game.PlaceId)] = setdata
-    writefile("BrainrotPolice/Config.json", game:GetService("HttpService"):JSONEncode(data))
+    writefile("ZynDevBrainrotScripts/Config.json", game:GetService("HttpService"):JSONEncode(data))
 
     elements:Toggle("Farm Brainrots", section, setdata.farmrots, function(v)
         env.setconfig("farmrots", v)

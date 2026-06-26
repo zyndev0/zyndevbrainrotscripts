@@ -13,7 +13,7 @@ return function(section, data)
     setdata.farming = setdata.farming or false
     setdata.winstage = setdata.winstage or 1
     data[tostring(game.PlaceId)] = setdata
-    writefile("BrainrotPolice/Config.json", game:GetService("HttpService"):JSONEncode(data))
+    writefile("ZynDevBrainrotScripts/Config.json", game:GetService("HttpService"):JSONEncode(data))
 
     print("yeah")
 
@@ -102,3 +102,4 @@ return function(section, data)
     end)
 
 end
+

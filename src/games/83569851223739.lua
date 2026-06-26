@@ -14,7 +14,7 @@ return function(section, data)
     setdata.farmevolve = setdata.farmevolve or false
     setdata.farmspeed = setdata.farmspeed or false
     data[tostring(game.PlaceId)] = setdata
-    writefile("BrainrotPolice/Config.json", game:GetService("HttpService"):JSONEncode(data))
+    writefile("ZynDevBrainrotScripts/Config.json", game:GetService("HttpService"):JSONEncode(data))
 
     local winsFold = workspace.Wins
 
@@ -61,3 +61,4 @@ return function(section, data)
         end
     end)
 end
+

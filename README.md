@@ -1,18 +1,19 @@
-# whoop whoop cuz its the brainrot police 🚓🚓🚓
-To suggest games, report bugs, etc. Join https://discord.gg/vaehz
+# ZynDev0 Brainrot Scripts
+A polished black & white glowing UI for reporting and loadstring support.
+To suggest games, report bugs, etc. Join https://github.com/zyndev0/zyndevbrainrotscripts/issues
 ## Last update 25/06/2026 {DD/MM/YYYY}
 
 This is an open source little project I made for a bunch of shitty brainrot games. Don't take it too serious lads
 
-https://wearentdevs.net/
+https://github.com/zyndev0/zyndevbrainrotscripts
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/IcantAffordSynapse/BrainrotPolice/refs/heads/main/src/init.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/zyndev0/zyndevbrainrotscripts/refs/heads/main/src/init.lua"))()
 ```
 
 ## Adding Custom Games
 1. Put `getgenv().FileScripts = true` before the loadstring.
-2. In your executors workspace folder, open the BrainrotPolice folder and make a new .lua file.
+2. In your executors workspace folder, open the ZynDevBrainrotScripts folder and make a new .lua file.
 3. Name it the place id of the game it supports, for example: `12345678910.lua`
 4. Enjoy!
 
@@ -42,3 +43,4 @@ return function(section)
     end)
 end
 ```
+
